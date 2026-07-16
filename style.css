@@ -1,0 +1,16 @@
+h1 {
+  font-size: 20px;
+  color: aquamarine;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 400;
+}
+
+h2 {
+  color: blue;
+
+}
+
+div {
+  height: auto;
+  width: 500px;
+}
